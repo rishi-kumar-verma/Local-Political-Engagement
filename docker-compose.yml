@@ -1,0 +1,26 @@
+version: '3.8'
+services:
+  mongo:
+    image: mongo:6.0
+    restart: always
+    volumes:
+      - mongo_data:/data/db
+    ports:
+      - "27017:27017"
+
+  api:
+    build:
+      context: ./apps/api
+    ports:
+      - "8001:8000"
+    environment:
+      - MONGO_URL=mongodb://mongo:27017/local_political_engagement
+      - UPLOAD_DIR=/data/uploads
+    volumes:
+      - ./apps/api/uploads:/data/uploads
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:
+    driver: local

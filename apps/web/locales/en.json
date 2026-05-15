@@ -1,0 +1,15 @@
+{
+  "home": "Home",
+  "observer": "Observer",
+  "admin": "Admin",
+  "login": "Login",
+  "logout": "Logout",
+  "welcome": "Welcome",
+  "latest_posts": "Latest Posts",
+  "no_posts": "No posts yet",
+  "signed_in_as": "Signed in as {{name}}",
+  "create_post": "Create Post",
+  "title": "Title",
+  "description": "Description",
+  "approve": "Approve"
+}

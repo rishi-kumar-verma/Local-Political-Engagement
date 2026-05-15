@@ -1,0 +1,15 @@
+{
+  "home": "मुख्य पृष्ठ",
+  "observer": "प्रेक्षक",
+  "admin": "प्रशासक",
+  "login": "लॉगिन",
+  "logout": "लॉगआउट",
+  "welcome": "स्वागत है",
+  "latest_posts": "नवीनतम प्रविष्टियाँ",
+  "no_posts": "अभी कोई पोस्ट नहीं",
+  "signed_in_as": "साइन इन: {{name}}",
+  "create_post": "पोस्ट बनाएँ",
+  "title": "शीर्षक",
+  "description": "विवरण",
+  "approve": "मंजूर करें"
+}
