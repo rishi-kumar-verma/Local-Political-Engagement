@@ -1,6 +1,6 @@
 # Local Political Engagement — FastAPI service
 
-Prereqs: Python 3.10+, MongoDB, pip.
+Prereqs: Python 3.14+, MongoDB, pip.
 
 Environment:
 - `MONGO_URL` — MongoDB connection string (defaults to local below in `.env.example`).
