@@ -8,3 +8,7 @@ pnpm-lock.yaml
 .env.*.local
 coverage/
 /.DS_Store
+./apps/api/.env
+*/.env
+./apps/api/app.logs
+*/app.logs
