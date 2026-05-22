@@ -16,6 +16,7 @@ async def verify(OTP: int):
     verify_otp_message = await verify_otp(OTP);
     return {"message": verify_otp_message}
 
+
 # @citizen_router.get("/getUserList")
 # async def read_citizens():
 #     usersList = await fetch_citizen_list()
